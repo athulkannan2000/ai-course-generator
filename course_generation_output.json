@@ -1,0 +1,739 @@
+{
+  "course_id": "crs_1d7fddc397f34612",
+  "status": "SUCCESS",
+  "user_prompt": "Explain photosynthesis to a 12-year-old in 5 minutes.",
+  "generated_at": "2025-10-29T15:42:56Z",
+  "curriculum": {
+    "title": "Photosynthesis: How Plants Make Their Own Food",
+    "modules": [
+      {
+        "id": 1,
+        "title": "What is Photosynthesis?",
+        "duration": "60s",
+        "duration_seconds": 100,
+        "learning_objectives": [
+          "Understand key concept 1",
+          "Apply knowledge from module 1"
+        ]
+      },
+      {
+        "id": 2,
+        "title": "The Recipe: What Plants Need",
+        "duration": "90s",
+        "duration_seconds": 100,
+        "learning_objectives": [
+          "Understand key concept 2",
+          "Apply knowledge from module 2"
+        ]
+      },
+      {
+        "id": 3,
+        "title": "What Plants Make and Why It Matters",
+        "duration": "90s",
+        "duration_seconds": 100,
+        "learning_objectives": [
+          "Understand key concept 3",
+          "Apply knowledge from module 3"
+        ]
+      }
+    ],
+    "target_audience": "12-year-old students",
+    "estimated_duration_minutes": 5,
+    "coherence_score": 4.2,
+    "agent_version": "v1.3",
+    "model": "gpt-4-turbo",
+    "latency_ms": 95,
+    "cache_hit": false,
+    "difficulty": "beginner"
+  },
+  "script": {
+    "modules": [
+      {
+        "module_id": 1,
+        "title": "What is Photosynthesis?",
+        "script_text": "Hey there! Have you ever wondered how plants eat? Well, here's the cool thing: they don't! Unlike us, plants don't need to hunt for food or go to the grocery store. Instead, they make their own food using a super clever process called photosynthesis.\n\nThe word 'photosynthesis' might sound complicated, but let's break it down. 'Photo' means light, and 'synthesis' means putting things together. So photosynthesis literally means 'putting things together using light.'\n\nEvery single plant on Earth—from the tiniest blade of grass to the tallest redwood tree—uses photosynthesis to survive. And here's the amazing part: when plants make their food, they also create oxygen, the very air we breathe! Without photosynthesis, life as we know it wouldn't exist.",
+        "word_count": 119,
+        "estimated_duration_seconds": 49,
+        "readability_score": {
+          "flesch_kincaid_grade": 6.4,
+          "reading_ease": 68.6
+        },
+        "ssml_markers": [
+          {
+            "position": 605,
+            "type": "emphasis",
+            "level": "moderate"
+          },
+          {
+            "position": 250,
+            "type": "break",
+            "duration_ms": 500
+          },
+          {
+            "position": 468,
+            "type": "break",
+            "duration_ms": 500
+          }
+        ]
+      },
+      {
+        "module_id": 2,
+        "title": "The Recipe: What Plants Need",
+        "script_text": "So how do plants pull off this incredible trick? Think of photosynthesis like a recipe. Just like you need specific ingredients to bake cookies, plants need three main things to make their food.\n\nFirst, they need sunlight. The sun's energy is like the power source for the whole operation. Plants capture this light using a special green pigment called chlorophyll, which is found inside tiny structures called chloroplasts in their leaves.\n\nSecond, they need water. Plants pull water up from the soil through their roots, and it travels all the way up to the leaves through tiny tubes. It's like the plant has its own plumbing system!\n\nThird, they need carbon dioxide—that's a gas in the air that we breathe out. Plants take it in through tiny pores on their leaves called stomata. These are like little mouths that open and close.\n\nWhen you mix sunlight, water, and carbon dioxide together inside a plant's leaves, something magical happens. The chloroplasts work like tiny factories, using the sun's energy to transform these simple ingredients into something plants can actually use as food.",
+        "word_count": 181,
+        "estimated_duration_seconds": 74,
+        "readability_score": {
+          "flesch_kincaid_grade": 6.1,
+          "reading_ease": 74.1
+        },
+        "ssml_markers": [
+          {
+            "position": 31,
+            "type": "emphasis",
+            "level": "moderate"
+          },
+          {
+            "position": 194,
+            "type": "break",
+            "duration_ms": 500
+          },
+          {
+            "position": 440,
+            "type": "break",
+            "duration_ms": 500
+          },
+          {
+            "position": 635,
+            "type": "break",
+            "duration_ms": 500
+          },
+          {
+            "position": 832,
+            "type": "break",
+            "duration_ms": 500
+          }
+        ]
+      },
+      {
+        "module_id": 3,
+        "title": "What Plants Make and Why It Matters",
+        "script_text": "Now for the big reveal: what do plants actually make? The main product is a type of sugar called glucose. Glucose is packed with energy, and plants use it to grow, make flowers, produce fruit, and basically do everything a plant needs to do.\n\nBut here's where it gets even better—photosynthesis has a bonus output: oxygen! Remember how plants take in carbon dioxide? Well, when they're done making glucose, they release oxygen back into the air as a waste product. One plant might not seem like much, but all the plants on Earth together produce about half of the oxygen in our atmosphere!\n\nThis creates a beautiful cycle: we breathe in oxygen and breathe out carbon dioxide. Plants take in our carbon dioxide and give us back oxygen. We need each other to survive! Every breath you take right now contains oxygen that was made by a plant somewhere through photosynthesis. Some scientists estimate that one large tree can provide a day's supply of oxygen for up to four people.\n\nSo the next time you see a tree or a plant, remember: it's not just sitting there looking pretty. It's a busy little factory working hard to make food for itself and oxygen for you. Pretty amazing, right?",
+        "word_count": 208,
+        "estimated_duration_seconds": 86,
+        "readability_score": {
+          "flesch_kincaid_grade": 6.4,
+          "reading_ease": 74.0
+        },
+        "ssml_markers": [
+          {
+            "position": 1168,
+            "type": "emphasis",
+            "level": "moderate"
+          },
+          {
+            "position": 241,
+            "type": "break",
+            "duration_ms": 500
+          },
+          {
+            "position": 589,
+            "type": "break",
+            "duration_ms": 500
+          },
+          {
+            "position": 977,
+            "type": "break",
+            "duration_ms": 500
+          }
+        ]
+      }
+    ],
+    "total_word_count": 508,
+    "total_estimated_duration_seconds": 209,
+    "tone_analysis": "friendly",
+    "content_safety_scan": {
+      "passed": true,
+      "flagged_content": [],
+      "moderation_score": 0.02
+    },
+    "agent_version": "v2.1",
+    "model": "gpt-4-turbo",
+    "latency_ms": 6
+  },
+  "fact_check": {
+    "total_claims_extracted": 25,
+    "claims_verified": 4,
+    "claims_flagged": 21,
+    "overall_pass_rate": 0.16,
+    "validation_results": [
+      {
+        "claim_id": 1,
+        "claim_text": "Unlike us, plants don't need to hunt for food or go to the grocery store",
+        "verification_status": "FLAGGED",
+        "confidence_score": 0.599,
+        "sources": [
+          "KnowledgeBase:general"
+        ],
+        "matched_statement": null,
+        "flag_reason": "LOW_CONFIDENCE",
+        "recommendation": "REJECT_OR_REVISE"
+      },
+      {
+        "claim_id": 2,
+        "claim_text": "Instead, they make their own food using a super clever process called photosynthesis",
+        "verification_status": "FLAGGED",
+        "confidence_score": 0.0,
+        "sources": [],
+        "matched_statement": null,
+        "flag_reason": "LOW_CONFIDENCE",
+        "recommendation": "REJECT_OR_REVISE"
+      },
+      {
+        "claim_id": 3,
+        "claim_text": "'Photo' means light, and 'synthesis' means putting things together",
+        "verification_status": "FLAGGED",
+        "confidence_score": 0.102,
+        "sources": [
+          "KnowledgeBase:general"
+        ],
+        "matched_statement": null,
+        "flag_reason": "LOW_CONFIDENCE",
+        "recommendation": "REJECT_OR_REVISE"
+      },
+      {
+        "claim_id": 4,
+        "claim_text": "So photosynthesis literally means 'putting things together using light",
+        "verification_status": "FLAGGED",
+        "confidence_score": 0.125,
+        "sources": [
+          "KnowledgeBase:general"
+        ],
+        "matched_statement": null,
+        "flag_reason": "LOW_CONFIDENCE",
+        "recommendation": "REJECT_OR_REVISE"
+      },
+      {
+        "claim_id": 5,
+        "claim_text": "'\n\nEvery single plant on Earth—from the tiniest blade of grass to the tallest redwood tree—uses photosynthesis to survive",
+        "verification_status": "FLAGGED",
+        "confidence_score": 0.222,
+        "sources": [
+          "KnowledgeBase:general"
+        ],
+        "matched_statement": null,
+        "flag_reason": "LOW_CONFIDENCE",
+        "recommendation": "REJECT_OR_REVISE"
+      },
+      {
+        "claim_id": 6,
+        "claim_text": "And here's the amazing part: when plants make their food, they also create oxygen, the very air we breathe",
+        "verification_status": "FLAGGED",
+        "confidence_score": 0.768,
+        "sources": [
+          "KnowledgeBase:general"
+        ],
+        "matched_statement": null,
+        "flag_reason": "MEDIUM_CONFIDENCE",
+        "recommendation": "MANUAL_REVIEW_REQUIRED"
+      },
+      {
+        "claim_id": 1,
+        "claim_text": "So how do plants pull off this incredible trick",
+        "verification_status": "FLAGGED",
+        "confidence_score": 0.845,
+        "sources": [
+          "KnowledgeBase:general"
+        ],
+        "matched_statement": null,
+        "flag_reason": "MEDIUM_CONFIDENCE",
+        "recommendation": "ALLOW_WITH_MONITORING"
+      },
+      {
+        "claim_id": 2,
+        "claim_text": "Think of photosynthesis like a recipe",
+        "verification_status": "FLAGGED",
+        "confidence_score": 0.174,
+        "sources": [
+          "KnowledgeBase:general"
+        ],
+        "matched_statement": null,
+        "flag_reason": "LOW_CONFIDENCE",
+        "recommendation": "REJECT_OR_REVISE"
+      },
+      {
+        "claim_id": 3,
+        "claim_text": "Just like you need specific ingredients to bake cookies, plants need three main things to make their food",
+        "verification_status": "FLAGGED",
+        "confidence_score": 0.0,
+        "sources": [],
+        "matched_statement": null,
+        "flag_reason": "LOW_CONFIDENCE",
+        "recommendation": "REJECT_OR_REVISE"
+      },
+      {
+        "claim_id": 4,
+        "claim_text": "First, they need sunlight",
+        "verification_status": "FLAGGED",
+        "confidence_score": 0.0,
+        "sources": [],
+        "matched_statement": null,
+        "flag_reason": "LOW_CONFIDENCE",
+        "recommendation": "REJECT_OR_REVISE"
+      },
+      {
+        "claim_id": 5,
+        "claim_text": "The sun's energy is like the power source for the whole operation",
+        "verification_status": "VERIFIED",
+        "confidence_score": 0.908,
+        "sources": [
+          "KnowledgeBase:general"
+        ],
+        "matched_statement": "Water is essential for all known forms of life."
+      },
+      {
+        "claim_id": 6,
+        "claim_text": "Plants capture this light using a special green pigment called chlorophyll, which is found inside tiny structures called chloroplasts in their leaves",
+        "verification_status": "FLAGGED",
+        "confidence_score": 0.0,
+        "sources": [],
+        "matched_statement": null,
+        "flag_reason": "LOW_CONFIDENCE",
+        "recommendation": "REJECT_OR_REVISE"
+      },
+      {
+        "claim_id": 7,
+        "claim_text": "Second, they need water",
+        "verification_status": "FLAGGED",
+        "confidence_score": 0.75,
+        "sources": [
+          "KnowledgeBase:general"
+        ],
+        "matched_statement": null,
+        "flag_reason": "MEDIUM_CONFIDENCE",
+        "recommendation": "MANUAL_REVIEW_REQUIRED"
+      },
+      {
+        "claim_id": 8,
+        "claim_text": "Third, they need carbon dioxide—that's a gas in the air that we breathe out",
+        "verification_status": "FLAGGED",
+        "confidence_score": 0.19,
+        "sources": [
+          "KnowledgeBase:general"
+        ],
+        "matched_statement": null,
+        "flag_reason": "LOW_CONFIDENCE",
+        "recommendation": "REJECT_OR_REVISE"
+      },
+      {
+        "claim_id": 9,
+        "claim_text": "Plants take it in through tiny pores on their leaves called stomata",
+        "verification_status": "FLAGGED",
+        "confidence_score": 0.718,
+        "sources": [
+          "KnowledgeBase:general"
+        ],
+        "matched_statement": null,
+        "flag_reason": "MEDIUM_CONFIDENCE",
+        "recommendation": "MANUAL_REVIEW_REQUIRED"
+      },
+      {
+        "claim_id": 10,
+        "claim_text": "These are like little mouths that open and close",
+        "verification_status": "VERIFIED",
+        "confidence_score": 0.881,
+        "sources": [
+          "KnowledgeBase:general"
+        ],
+        "matched_statement": "The Earth orbits the Sun once every 365.25 days."
+      },
+      {
+        "claim_id": 11,
+        "claim_text": "The chloroplasts work like tiny factories, using the sun's energy to transform these simple ingredients into something plants can actually use as food",
+        "verification_status": "VERIFIED",
+        "confidence_score": 0.866,
+        "sources": [
+          "KnowledgeBase:general"
+        ],
+        "matched_statement": "The Earth orbits the Sun once every 365.25 days."
+      },
+      {
+        "claim_id": 1,
+        "claim_text": "Now for the big reveal: what do plants actually make",
+        "verification_status": "FLAGGED",
+        "confidence_score": 0.205,
+        "sources": [
+          "KnowledgeBase:general"
+        ],
+        "matched_statement": null,
+        "flag_reason": "LOW_CONFIDENCE",
+        "recommendation": "REJECT_OR_REVISE"
+      },
+      {
+        "claim_id": 2,
+        "claim_text": "The main product is a type of sugar called glucose",
+        "verification_status": "VERIFIED",
+        "confidence_score": 0.923,
+        "sources": [
+          "KnowledgeBase:general"
+        ],
+        "matched_statement": "Water is essential for all known forms of life."
+      },
+      {
+        "claim_id": 3,
+        "claim_text": "Glucose is packed with energy, and plants use it to grow, make flowers, produce fruit, and basically do everything a plant needs to do",
+        "verification_status": "FLAGGED",
+        "confidence_score": 0.257,
+        "sources": [
+          "KnowledgeBase:general"
+        ],
+        "matched_statement": null,
+        "flag_reason": "LOW_CONFIDENCE",
+        "recommendation": "REJECT_OR_REVISE"
+      },
+      {
+        "claim_id": 4,
+        "claim_text": "But here's where it gets even better—photosynthesis has a bonus output: oxygen",
+        "verification_status": "FLAGGED",
+        "confidence_score": 0.0,
+        "sources": [],
+        "matched_statement": null,
+        "flag_reason": "LOW_CONFIDENCE",
+        "recommendation": "REJECT_OR_REVISE"
+      },
+      {
+        "claim_id": 5,
+        "claim_text": "This creates a beautiful cycle: we breathe in oxygen and breathe out carbon dioxide",
+        "verification_status": "FLAGGED",
+        "confidence_score": 0.15,
+        "sources": [
+          "KnowledgeBase:general"
+        ],
+        "matched_statement": null,
+        "flag_reason": "LOW_CONFIDENCE",
+        "recommendation": "REJECT_OR_REVISE"
+      },
+      {
+        "claim_id": 6,
+        "claim_text": "We need each other to survive",
+        "verification_status": "FLAGGED",
+        "confidence_score": 0.0,
+        "sources": [],
+        "matched_statement": null,
+        "flag_reason": "LOW_CONFIDENCE",
+        "recommendation": "REJECT_OR_REVISE"
+      },
+      {
+        "claim_id": 7,
+        "claim_text": "Every breath you take right now contains oxygen that was made by a plant somewhere through photosynthesis",
+        "verification_status": "FLAGGED",
+        "confidence_score": 0.257,
+        "sources": [
+          "KnowledgeBase:general"
+        ],
+        "matched_statement": null,
+        "flag_reason": "LOW_CONFIDENCE",
+        "recommendation": "REJECT_OR_REVISE"
+      },
+      {
+        "claim_id": 8,
+        "claim_text": "It's a busy little factory working hard to make food for itself and oxygen for you",
+        "verification_status": "FLAGGED",
+        "confidence_score": 0.454,
+        "sources": [
+          "KnowledgeBase:general"
+        ],
+        "matched_statement": null,
+        "flag_reason": "LOW_CONFIDENCE",
+        "recommendation": "REJECT_OR_REVISE"
+      }
+    ],
+    "quality_assessment": {
+      "factual_accuracy": "LOW",
+      "requires_manual_review": true,
+      "auto_approve": false,
+      "flagged_claims_summary": {
+        "high_severity": 17,
+        "medium_severity": 4,
+        "low_severity": 0
+      }
+    },
+    "knowledge_sources": [
+      "KnowledgeBase:general"
+    ],
+    "agent_version": "v1.0",
+    "model": "gpt-4",
+    "latency_ms": 392
+  },
+  "images": {
+    "total_images_requested": 3,
+    "images_sourced": 3,
+    "api_success_rate": 1.0,
+    "fallbacks_triggered": 0,
+    "images": [
+      {
+        "image_id": "img_001_00",
+        "module_id": 1,
+        "search_query": "what photosynthesis?",
+        "description": "Close-up of vibrant green plant leaves with sunlight filtering through",
+        "mock_url": "https://cdn.mockplatform.com/courses/phot_001/green_leaves_sunlight.jpg",
+        "source_api": "unsplash",
+        "photographer": "Jeremy Bishop",
+        "photographer_url": "https://unsplash.com/@jeremybishop",
+        "license": "Unsplash License",
+        "attribution_text": "Photo by Jeremy Bishop on Unsplash",
+        "dimensions": {
+          "width": 1920,
+          "height": 1280
+        },
+        "file_size_kb": 300,
+        "relevance_score": 0.85,
+        "alt_text": "Close-up of vibrant green plant leaves with sunlight filtering through"
+      },
+      {
+        "image_id": "img_002_00",
+        "module_id": 2,
+        "search_query": "recipe: what plants need",
+        "description": "Oxygen bubbles rising from aquatic plants underwater",
+        "mock_url": "https://cdn.mockplatform.com/courses/phot_001/oxygen_bubbles_plants.jpg",
+        "source_api": "unsplash",
+        "photographer": "Zoltan Tasi",
+        "photographer_url": "https://unsplash.com/@zoltantasi",
+        "license": "Unsplash License",
+        "attribution_text": "Photo by Zoltan Tasi on Unsplash",
+        "dimensions": {
+          "width": 1920,
+          "height": 1280
+        },
+        "file_size_kb": 300,
+        "relevance_score": 0.9,
+        "alt_text": "Oxygen bubbles rising from aquatic plants underwater"
+      },
+      {
+        "image_id": "img_003_00",
+        "module_id": 3,
+        "search_query": "what plants make matters",
+        "description": "Oxygen bubbles rising from aquatic plants underwater",
+        "mock_url": "https://cdn.mockplatform.com/courses/phot_001/oxygen_bubbles_plants.jpg",
+        "source_api": "unsplash",
+        "photographer": "Zoltan Tasi",
+        "photographer_url": "https://unsplash.com/@zoltantasi",
+        "license": "Unsplash License",
+        "attribution_text": "Photo by Zoltan Tasi on Unsplash",
+        "dimensions": {
+          "width": 1920,
+          "height": 1280
+        },
+        "file_size_kb": 300,
+        "relevance_score": 0.9,
+        "alt_text": "Oxygen bubbles rising from aquatic plants underwater"
+      }
+    ],
+    "license_compliance_check": {
+      "all_licenses_valid": true,
+      "attribution_required": 3,
+      "commercial_use_allowed": 3,
+      "audit_timestamp": "2025-10-29T15:42:53Z"
+    },
+    "agent_version": "v1.1",
+    "primary_api": "unsplash",
+    "latency_ms": 296
+  },
+  "audio": {
+    "audio_segments": [
+      {
+        "segment_id": "audio_001",
+        "module_id": 1,
+        "script_text": "Hey there! Have you ever wondered how plants eat? Well, here's the cool thing: they don't! Unlike us...",
+        "mock_audio_url": "https://cdn.mockplatform.com/courses/audio_module_1.mp3",
+        "duration_seconds": 52,
+        "file_size_kb": 832,
+        "format": "mp3",
+        "bitrate_kbps": 128,
+        "sample_rate_hz": 44100,
+        "voice_characteristics": {
+          "gender": "female",
+          "age_range": "young_adult",
+          "tone": "friendly, enthusiastic",
+          "speaking_rate_wpm": 145
+        },
+        "prosody_features": {
+          "pitch_variance": "high",
+          "emphasis_count": 4,
+          "pause_count": 9
+        },
+        "quality_metrics": {
+          "predicted_mos": 4.4,
+          "wer_estimate": 0.008,
+          "naturalness_score": 0.91
+        },
+        "cost_usd": 0.2268
+      },
+      {
+        "segment_id": "audio_002",
+        "module_id": 2,
+        "script_text": "So how do plants pull off this incredible trick? Think of photosynthesis like a recipe. Just like yo...",
+        "mock_audio_url": "https://cdn.mockplatform.com/courses/audio_module_2.mp3",
+        "duration_seconds": 77,
+        "file_size_kb": 1232,
+        "format": "mp3",
+        "bitrate_kbps": 128,
+        "sample_rate_hz": 44100,
+        "voice_characteristics": {
+          "gender": "female",
+          "age_range": "young_adult",
+          "tone": "friendly, enthusiastic",
+          "speaking_rate_wpm": 145
+        },
+        "prosody_features": {
+          "pitch_variance": "high",
+          "emphasis_count": 2,
+          "pause_count": 16
+        },
+        "quality_metrics": {
+          "predicted_mos": 4.4,
+          "wer_estimate": 0.008,
+          "naturalness_score": 0.91
+        },
+        "cost_usd": 0.3285
+      },
+      {
+        "segment_id": "audio_003",
+        "module_id": 3,
+        "script_text": "Now for the big reveal: what do plants actually make? The main product is a type of sugar called glu...",
+        "mock_audio_url": "https://cdn.mockplatform.com/courses/audio_module_3.mp3",
+        "duration_seconds": 89,
+        "file_size_kb": 1424,
+        "format": "mp3",
+        "bitrate_kbps": 128,
+        "sample_rate_hz": 44100,
+        "voice_characteristics": {
+          "gender": "female",
+          "age_range": "young_adult",
+          "tone": "friendly, enthusiastic",
+          "speaking_rate_wpm": 145
+        },
+        "prosody_features": {
+          "pitch_variance": "high",
+          "emphasis_count": 6,
+          "pause_count": 12
+        },
+        "quality_metrics": {
+          "predicted_mos": 4.4,
+          "wer_estimate": 0.008,
+          "naturalness_score": 0.91
+        },
+        "cost_usd": 0.3549
+      }
+    ],
+    "total_duration_seconds": 218,
+    "total_file_size_kb": 3488,
+    "average_mos": 4.4,
+    "voice_consistency_score": 0.96,
+    "audio_processing": {
+      "normalization_applied": true,
+      "noise_reduction": true,
+      "volume_leveling": true
+    },
+    "cost_estimate": {
+      "tts_api_cost_usd": 0.9102,
+      "storage_cost_usd": 0.0012,
+      "total_cost_usd": 0.9114
+    },
+    "agent_version": "v3.2",
+    "tts_provider": "elevenlabs",
+    "voice_id": "bella",
+    "latency_ms": 2511
+  },
+  "final_course": {
+    "course_id": "crs_1d7fddc397f34612",
+    "title": "Photosynthesis: How Plants Make Their Own Food",
+    "description": "A 5-minute course on Explain photosynthesis to a 12-year-old in 5 minutes.",
+    "duration_minutes": 5,
+    "difficulty": "beginner",
+    "language": "en",
+    "created_at": "2025-10-29T15:42:56Z",
+    "access_url": "https://cdn.mockplatform.com/courses/crs_1d7fddc397f34612/index.html",
+    "modules": [
+      {
+        "module_id": 1,
+        "title": "What is Photosynthesis?",
+        "order": 1,
+        "content": {
+          "text": "Hey there! Have you ever wondered how plants eat? Well, here's the cool thing: they don't! Unlike us, plants don't need to hunt for food or go to the grocery store. Instead, they make their own food using a super clever process called photosynthesis.\n\nThe word 'photosynthesis' might sound complicated, but let's break it down. 'Photo' means light, and 'synthesis' means putting things together. So photosynthesis literally means 'putting things together using light.'\n\nEvery single plant on Earth—from the tiniest blade of grass to the tallest redwood tree—uses photosynthesis to survive. And here's the amazing part: when plants make their food, they also create oxygen, the very air we breathe! Without photosynthesis, life as we know it wouldn't exist.",
+          "audio_url": "https://cdn.mockplatform.com/courses/audio_module_1.mp3",
+          "audio_duration_seconds": 52,
+          "images": [
+            {
+              "url": "https://cdn.mockplatform.com/courses/phot_001/green_leaves_sunlight.jpg",
+              "alt_text": "Close-up of vibrant green plant leaves with sunlight filtering through",
+              "caption": "Close-up of vibrant green plant leaves with sunlight filtering through",
+              "attribution": "Photo by Jeremy Bishop on Unsplash",
+              "position": "center"
+            }
+          ]
+        }
+      },
+      {
+        "module_id": 2,
+        "title": "The Recipe: What Plants Need",
+        "order": 2,
+        "content": {
+          "text": "So how do plants pull off this incredible trick? Think of photosynthesis like a recipe. Just like you need specific ingredients to bake cookies, plants need three main things to make their food.\n\nFirst, they need sunlight. The sun's energy is like the power source for the whole operation. Plants capture this light using a special green pigment called chlorophyll, which is found inside tiny structures called chloroplasts in their leaves.\n\nSecond, they need water. Plants pull water up from the soil through their roots, and it travels all the way up to the leaves through tiny tubes. It's like the plant has its own plumbing system!\n\nThird, they need carbon dioxide—that's a gas in the air that we breathe out. Plants take it in through tiny pores on their leaves called stomata. These are like little mouths that open and close.\n\nWhen you mix sunlight, water, and carbon dioxide together inside a plant's leaves, something magical happens. The chloroplasts work like tiny factories, using the sun's energy to transform these simple ingredients into something plants can actually use as food.",
+          "audio_url": "https://cdn.mockplatform.com/courses/audio_module_2.mp3",
+          "audio_duration_seconds": 77,
+          "images": [
+            {
+              "url": "https://cdn.mockplatform.com/courses/phot_001/oxygen_bubbles_plants.jpg",
+              "alt_text": "Oxygen bubbles rising from aquatic plants underwater",
+              "caption": "Oxygen bubbles rising from aquatic plants underwater",
+              "attribution": "Photo by Zoltan Tasi on Unsplash",
+              "position": "center"
+            }
+          ]
+        }
+      },
+      {
+        "module_id": 3,
+        "title": "What Plants Make and Why It Matters",
+        "order": 3,
+        "content": {
+          "text": "Now for the big reveal: what do plants actually make? The main product is a type of sugar called glucose. Glucose is packed with energy, and plants use it to grow, make flowers, produce fruit, and basically do everything a plant needs to do.\n\nBut here's where it gets even better—photosynthesis has a bonus output: oxygen! Remember how plants take in carbon dioxide? Well, when they're done making glucose, they release oxygen back into the air as a waste product. One plant might not seem like much, but all the plants on Earth together produce about half of the oxygen in our atmosphere!\n\nThis creates a beautiful cycle: we breathe in oxygen and breathe out carbon dioxide. Plants take in our carbon dioxide and give us back oxygen. We need each other to survive! Every breath you take right now contains oxygen that was made by a plant somewhere through photosynthesis. Some scientists estimate that one large tree can provide a day's supply of oxygen for up to four people.\n\nSo the next time you see a tree or a plant, remember: it's not just sitting there looking pretty. It's a busy little factory working hard to make food for itself and oxygen for you. Pretty amazing, right?",
+          "audio_url": "https://cdn.mockplatform.com/courses/audio_module_3.mp3",
+          "audio_duration_seconds": 89,
+          "images": [
+            {
+              "url": "https://cdn.mockplatform.com/courses/phot_001/oxygen_bubbles_plants.jpg",
+              "alt_text": "Oxygen bubbles rising from aquatic plants underwater",
+              "caption": "Oxygen bubbles rising from aquatic plants underwater",
+              "attribution": "Photo by Zoltan Tasi on Unsplash",
+              "position": "center"
+            }
+          ]
+        }
+      }
+    ],
+    "metadata": {
+      "total_word_count": 508,
+      "total_images": 3,
+      "total_audio_duration_seconds": 218,
+      "quality_score": 0.67,
+      "quality_gates_passed": false
+    }
+  },
+  "performance_summary": {
+    "total_pipeline_time_ms": 3013,
+    "breakdown": {
+      "curriculum_planner": 95,
+      "script_writer": 6,
+      "parallel_execution": 397,
+      "fact_checker": 392,
+      "image_fetcher": 296,
+      "audio_agent": 2511,
+      "aggregator": 0
+    },
+    "within_sla": true,
+    "sla_target_ms": 10000,
+    "buffer_remaining_ms": 6987
+  },
+  "orchestrator_version": "v1.2.3"
+}
